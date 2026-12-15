@@ -3515,8 +3515,8 @@
                         Phòng HCNS phụ trách
                     </span>
                     <span class="welcome-hero-chip">
-                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                        Thứ 5 • 11:00 – 16:00
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+                        Hàng nội bộ CBNV
                     </span>
                 </div>
             </div>
@@ -3606,8 +3606,8 @@
                     <span>Đơn không hoàn tất thanh toán đúng hạn sẽ bị hủy tự động.</span>
                 </div>
                 <div class="policy-item">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                    <span>Kho phát hàng từ <strong>14h–16h mỗi Thứ 7</strong> tại cổng Nhà máy.</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                    <span>Hàng mua nội bộ sẽ được <strong>bóc màng co</strong>, <strong>không được sử dụng cho mục đích kinh doanh</strong>.</span>
                 </div>
                 <div class="policy-item">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
@@ -3689,38 +3689,10 @@
                             </div>
                         </div>
 
-                        <!-- Step 2: Delivery (Ẩn khi hệ thống đóng) -->
-                        <div class="section-block order-only-section">
-                            <div class="section-label">
-                                <span class="step-num">2</span>
-                                Hình thức nhận hàng
-                            </div>
-                            <div class="delivery-cards">
-                                <label class="delivery-card selected" id="cardDeliveryDirect" for="deliveryDirect">
-                                    <input type="radio" id="deliveryDirect" name="deliveryType" value="direct" checked required>
-                                    <span>
-                                        <span class="delivery-card-title">Lấy trực tiếp</span>
-                                        <span class="delivery-card-sub">Nhận tại cổng bảo vệ 14h–16h Thứ 7</span>
-                                    </span>
-                                </label>
-                                <label class="delivery-card" id="cardDeliveryStore" for="deliveryStore">
-                                    <input type="radio" id="deliveryStore" name="deliveryType" value="store">
-                                    <span>
-                                        <span class="delivery-card-title">Ghi tên để hàng lại</span>
-                                        <span class="delivery-card-sub">Để tại cổng bảo vệ, tự nhận sau</span>
-                                    </span>
-                                </label>
-                            </div>
-                            <div class="delivery-note">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
-                                <span id="deliveryNote">Kho phát hàng vào 14h-16h thứ 7 (tuần mua hàng) tại cổng bảo vệ, Kho sẽ thu hồi hàng vào kho sau khung giờ này nếu người mua không tới nhận</span>
-                            </div>
-                        </div>
-
-                        <!-- Step 3: Products (Ẩn khi hệ thống đóng) -->
+                        <!-- Step 2: Products (Ẩn khi hệ thống đóng — mặc định lấy trực tiếp) -->
                         <div class="section-block order-only-section" style="margin-bottom: 0;">
                             <div class="section-label">
-                                <span class="step-num">3</span>
+                                <span class="step-num">2</span>
                                 Danh sách sản phẩm
                             </div>
                             <div class="products-panel">
@@ -3908,7 +3880,7 @@
                     </div>
                     <div class="recap-item">
                         <span class="recap-label">Hình thức nhận</span>
-                        <span class="recap-value" id="recapDelivery">—</span>
+                        <span class="recap-value" id="recapDelivery">Lấy trực tiếp</span>
                     </div>
                     <div class="recap-item">
                         <span class="recap-label">Số lượng đặt</span>
@@ -3930,9 +3902,9 @@
                         <span class="policy-rule-num">2</span>
                         <div><strong>Định mức mua hàng:</strong> Mỗi CBNV được đặt tối đa <strong>8 thùng/tháng</strong> (trừ các sản phẩm có nhãn <em>Không giới hạn</em>).</div>
                     </div>
-                    <div class="policy-rule-card" id="policyDeliveryRuleCard">
+                    <div class="policy-rule-card is-delivery-warn">
                         <span class="policy-rule-num">3</span>
-                        <div id="policyDeliveryRuleText"><strong>Nhận hàng:</strong> Kho phát hàng từ 14h–16h Thứ 7 (tuần mua hàng) tại cổng bảo vệ.</div>
+                        <div><strong>Quy định sử dụng hàng nội bộ:</strong> Hàng mua nội bộ sẽ được <strong>bóc màng co</strong> và <strong>không được sử dụng cho mục đích kinh doanh</strong>.</div>
                     </div>
                     <div class="policy-rule-card">
                         <span class="policy-rule-num">4</span>
@@ -4007,8 +3979,6 @@
         const orderCardSubtitle = document.getElementById('orderCardSubtitle');
         const step1LabelText = document.getElementById('step1LabelText');
         const btnOpenAnnouncement = document.getElementById('btnOpenAnnouncement');
-        const cardDeliveryDirect = document.getElementById('cardDeliveryDirect');
-        const cardDeliveryStore = document.getElementById('cardDeliveryStore');
         const mobileAnnouncementTicker = document.getElementById('mobileAnnouncementTicker');
         const mobileCheckoutBar = document.getElementById('mobileCheckoutBar');
         const mobileCheckoutLabel = document.getElementById('mobileCheckoutLabel');
@@ -4025,18 +3995,12 @@
         const recapDelivery = document.getElementById('recapDelivery');
         const recapCartons = document.getElementById('recapCartons');
         const recapTotal = document.getElementById('recapTotal');
-        const policyDeliveryRuleCard = document.getElementById('policyDeliveryRuleCard');
-        const policyDeliveryRuleText = document.getElementById('policyDeliveryRuleText');
 
         // --- Constants & State ---
         let pendingOrderPayload = null;
         let activeMobileTab = 'order';
         let lastGrandTotal = 0;
         let lastTotalCartons = 0;
-        const DELIVERY_NOTES = {
-            direct: 'Kho phát hàng vào 14h-16h thứ 7 (tuần mua hàng) tại cổng bảo vệ, Kho sẽ thu hồi hàng vào kho sau khung giờ này nếu người mua không tới nhận',
-            store: 'Người mua không lấy được vào 14h-16h thứ 7 và đồng ý việc Kho sẽ ghi tên vào hàng và để tại cổng bảo vệ, người mua lấy sau và tự chịu trách nhiệm nếu hàng bị mất, ướt, hỏng...'
-        };
         let availableProducts = [];
         let employeesByDept = {};
         let employeesForDept = [];
@@ -4096,15 +4060,6 @@
             const formattedMessage = escapeHtml(message).replace(/\n/g, '<br>');
             alertContainer.innerHTML = `<div class="alert alert-${safeType}">${formattedMessage}</div>`;
             window.scrollTo({ top: 0, behavior: 'smooth' });
-        };
-
-        const updateDeliveryCardUI = (value) => {
-            cardDeliveryDirect.classList.toggle('selected', value === 'direct');
-            cardDeliveryStore.classList.toggle('selected', value === 'store');
-            const noteEl = document.getElementById('deliveryNote');
-            if (DELIVERY_NOTES[value]) {
-                noteEl.textContent = DELIVERY_NOTES[value];
-            }
         };
 
         const updateMobileCheckoutBar = () => {
@@ -4838,9 +4793,6 @@
             updateProductCountBadge();
             totalSummary.style.display = 'none';
 
-            document.getElementById('deliveryDirect').checked = true;
-            updateDeliveryCardUI('direct');
-
             departmentSelect.value = currentDepartment;
             employeeInput.value = currentEmployeeInput;
             selectedEmployeeName = currentEmployee;
@@ -4911,10 +4863,6 @@
             }
         });
 
-        document.getElementsByName('deliveryType').forEach(radio => {
-            radio.addEventListener('change', (e) => updateDeliveryCardUI(e.target.value));
-        });
-
         btnAddProduct.addEventListener('click', addProductRow);
         resetBtn.addEventListener('click', resetForm);
         modalCloseBtn.addEventListener('click', closeProductModal);
@@ -4960,20 +4908,9 @@
         const openPolicyConfirmModal = (payload) => {
             pendingOrderPayload = payload;
             if (recapEmployee) recapEmployee.textContent = `${payload.employeeName} (${payload.department})`;
-            if (recapDelivery) recapDelivery.textContent = payload.deliveryType === 'store' ? 'Ghi tên để hàng lại' : 'Lấy trực tiếp';
+            if (recapDelivery) recapDelivery.textContent = 'Lấy trực tiếp';
             if (recapCartons) recapCartons.textContent = `${payload.totalCartons} thùng (${payload.orders.length} mặt hàng)`;
             if (recapTotal) recapTotal.textContent = formatCurrency(payload.grandTotal);
-
-            if (policyDeliveryRuleCard && policyDeliveryRuleText) {
-                policyDeliveryRuleCard.classList.remove('is-delivery-warn', 'is-delivery-direct');
-                if (payload.deliveryType === 'store') {
-                    policyDeliveryRuleCard.classList.add('is-delivery-warn');
-                    policyDeliveryRuleText.innerHTML = '<strong>Nhận hàng (Ghi tên để hàng lại):</strong> ' + escapeHtml(DELIVERY_NOTES.store);
-                } else {
-                    policyDeliveryRuleCard.classList.add('is-delivery-direct');
-                    policyDeliveryRuleText.innerHTML = '<strong>Nhận hàng (Lấy trực tiếp):</strong> ' + escapeHtml(DELIVERY_NOTES.direct);
-                }
-            }
 
             if (policyConfirmModal) {
                 policyConfirmModal.classList.add('show');
@@ -5069,7 +5006,6 @@
                 return;
             }
 
-            const deliveryType = document.querySelector('input[name="deliveryType"]:checked').value;
             const orders = [];
             const requestedByCode = {};
 
@@ -5109,10 +5045,6 @@
                     soLuong: qty,
                 };
 
-                if (deliveryType === 'store') {
-                    order.kieuLayHang = 'Ghi tên để hàng lại';
-                }
-
                 orders.push(order);
             }
 
@@ -5128,7 +5060,6 @@
             // Mở popup xác nhận hiểu rõ quy định — bấm Đồng ý đồng nghĩa với đặt hàng
             openPolicyConfirmModal({
                 orders,
-                deliveryType,
                 employeeName: selectedEmployeeName,
                 department: departmentSelect.value,
                 totalCartons,
